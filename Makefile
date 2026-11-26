@@ -1,10 +1,10 @@
-CXX = g++
-CXXFLAGS = -std=c++11 -O2 -Wall
+CC = gcc
+CFLAGS = -std=c11 -O2 -Wall
 
 all: code
 
-code: solution.cpp
-	$(CXX) $(CXXFLAGS) -o code solution.cpp
+code: solution.c
+	$(CC) $(CFLAGS) -o code solution.c
 
 clean:
 	rm -f code
