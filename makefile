@@ -3,8 +3,8 @@ CXXFLAGS = -std=c++17 -O2 -Wall
 
 all: code
 
-code: main.cpp
-	$(CXX) $(CXXFLAGS) -o code main.cpp
+code: solution.cpp
+	$(CXX) $(CXXFLAGS) -o code solution.cpp
 
 clean:
 	rm -f code
